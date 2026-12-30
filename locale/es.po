@@ -21,3 +21,7 @@ msgstr "Líneas de venta"
 msgctxt "model:ir.ui.menu,name:menu_sale_line_standalone_form"
 msgid "Sale Lines"
 msgstr "Líneas de venta"
+
+msgctxt "model:ir.rule.group,name:rule_group_sale_line_companies"
+msgid "User in companies"
+msgstr "Usuario de las empresas"
